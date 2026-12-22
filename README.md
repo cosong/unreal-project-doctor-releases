@@ -13,7 +13,8 @@ download `UnrealProjectDoctor_<version>_x64-setup.exe` and run it.
 
 ## Updates
 
-An installed copy updates itself: a new version downloads in the background, and the
-application offers to restart into it. Your projects, scans and settings are kept.
+An installed copy updates itself: a new version downloads in the background, and a
+button in its title bar restarts into it in one click. After the restart a window shows what
+changed. Your projects, scans and settings are kept.
 
 This repository only hosts the released installers and the update feed (`latest.json`).
