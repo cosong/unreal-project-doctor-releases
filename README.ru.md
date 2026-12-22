@@ -9,11 +9,11 @@
 
 ## Скачать
 
-### ⬇️ [Скачать для Windows (.exe), v0.11.0](https://github.com/cosong/unreal-project-doctor-releases/releases/download/v0.11.0/UnrealProjectDoctor_0.11.0_x64-setup.exe)
+### ⬇️ [Скачать последнюю версию для Windows](https://github.com/cosong/unreal-project-doctor-releases/releases/latest)
 
-Не знаешь, какой файл выбрать? Бери этот. Для Windows 10 и 11, 64-бит.
+На этой странице, в разделе **Assets**, возьми файл, который заканчивается на **`-setup.exe`**. Для Windows 10 и 11, 64-бит.
 
-Другие варианты: [пакет MSI](https://github.com/cosong/unreal-project-doctor-releases/releases/download/v0.11.0/UnrealProjectDoctor_0.11.0_x64.msi) · [все версии](https://github.com/cosong/unreal-project-doctor-releases/releases)
+Файл `.msi` там для тех, кому нужен именно MSI-пакет. Старые версии: [все релизы](https://github.com/cosong/unreal-project-doctor-releases/releases)
 
 1. Скачай файл и запусти его.
 2. Если Windows покажет окно **«Система Windows защитила ваш компьютер»**, нажми **«Подробнее»**, затем **«Выполнить в любом случае»**. Установщик не подписан платным сертификатом, поэтому Windows предупреждает о нём. Это нужно только при первой установке.

@@ -9,11 +9,11 @@ A free Windows app that scans your project, shows what is wrong and helps you fi
 
 ## Download
 
-### ⬇️ [Download for Windows (.exe), v0.11.0](https://github.com/cosong/unreal-project-doctor-releases/releases/download/v0.11.0/UnrealProjectDoctor_0.11.0_x64-setup.exe)
+### ⬇️ [Download the latest version for Windows](https://github.com/cosong/unreal-project-doctor-releases/releases/latest)
 
-Not sure which file you need? Take this one. For Windows 10 and 11, 64-bit.
+On that page, under **Assets**, take the file that ends in **`-setup.exe`**. For Windows 10 and 11, 64-bit.
 
-Other options: [MSI package](https://github.com/cosong/unreal-project-doctor-releases/releases/download/v0.11.0/UnrealProjectDoctor_0.11.0_x64.msi) · [all versions](https://github.com/cosong/unreal-project-doctor-releases/releases)
+The `.msi` file there is for those who need an MSI package. Older versions: [all releases](https://github.com/cosong/unreal-project-doctor-releases/releases)
 
 1. Download the file and run it.
 2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. The installer is not signed with a paid certificate, so Windows warns about it. This is needed only for the first installation.
