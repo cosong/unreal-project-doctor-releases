@@ -1,20 +1,54 @@
-# Unreal Project Doctor — downloads
+<p align="center"><img src="images/icon.png" width="96" alt=""></p>
 
-Diagnostics and optimisation assistant for Unreal Engine 5 projects (Windows).
+<h1 align="center">Unreal Project Doctor</h1>
+
+<p align="center"><b>Understand your Unreal Engine 5 project. Find bottlenecks. Optimize with confidence.</b><br>
+A free Windows app that scans your project, shows what is wrong and helps you fix it.</p>
+
+<p align="center">English · <a href="README.ru.md">Русский</a></p>
 
 ## Download
 
-Get the latest installer from **[Releases](https://github.com/cosong/unreal-project-doctor-releases/releases/latest)**:
-download `UnrealProjectDoctor_<version>_x64-setup.exe` and run it.
+### ⬇️ [Download for Windows (.exe), v0.11.0](https://github.com/cosong/unreal-project-doctor-releases/releases/download/v0.11.0/UnrealProjectDoctor_0.11.0_x64-setup.exe)
 
-> **"Windows protected your PC"?** The installer is not signed with a paid code-signing
-> certificate, so Microsoft Defender SmartScreen warns about it. Click **More info**, then
-> **Run anyway**. This is needed only for the first installation: updates install themselves.
+Not sure which file you need? Take this one. For Windows 10 and 11, 64-bit.
 
-## Updates
+Other options: [MSI package](https://github.com/cosong/unreal-project-doctor-releases/releases/download/v0.11.0/UnrealProjectDoctor_0.11.0_x64.msi) · [all versions](https://github.com/cosong/unreal-project-doctor-releases/releases)
 
-An installed copy updates itself: a new version downloads in the background, and a
-button in its title bar restarts into it in one click. After the restart a window shows what
-changed. Your projects, scans and settings are kept.
+1. Download the file and run it.
+2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. The installer is not signed with a paid certificate, so Windows warns about it. This is needed only for the first installation.
+3. Add your `.uproject` file and press **Quick Scan**.
 
-This repository only hosts the released installers and the update feed (`latest.json`).
+After that the app updates itself: a new version downloads in the background and installs in one click.
+
+![Project overview](images/dashboard.png)
+
+## What it does
+
+- **Project health at a glance.** A score, the most important problems and the assets behind them.
+- **Quick Scan, without opening Unreal Editor.** Project size, largest files, duplicates, caches, maps and config settings.
+- **Deep Scan.** Meshes, textures, materials, Blueprints, levels, lighting and dependencies, read by Unreal Engine itself.
+- **Clear explanations.** Every issue says why it matters, how to fix it and how certain the finding is.
+- **Guided fixes.** Review the changes and apply them in your open Unreal Editor as one undoable step.
+- **Performance.** Import CSV Profiler captures, compare runs and spot regressions by map.
+- **Reports.** Compare scans and export to HTML, PDF, CSV or JSON.
+- **12 interface languages.** English, Українська, Русский, 简体中文, Español, Português, Français, Deutsch, 日本語, 한국어, Polski, Türkçe.
+
+| Issues | Level analysis |
+|---|---|
+| ![Issues](images/issues.png) | ![Level analysis](images/levels.png) |
+
+![Guided optimization](images/optimize.png)
+
+<sub>Screenshots show demo data.</sub>
+
+## Safe for your project
+
+- **Scans are read-only.** Your project changes only after you confirm it.
+- **Your data stays on your computer.** No account, no telemetry, no cloud. The app goes online only to check for and download updates.
+- **Free, with no limits and no ads.** If it helps you, you can [support the author on Ko-fi](https://ko-fi.com/tonyholiday).
+
+## Good to know
+
+- Made for Unreal Engine 5 projects.
+- Quick Scan works right away. Deep Scan and guided fixes need a small editor plugin: the app builds it for your engine version and installs it when you confirm. Building it requires Visual Studio C++ tools.
